@@ -1,0 +1,12 @@
+,dtype,missing_n,missing_pct,unique
+age,float64,0,0.0,58
+sex,float64,0,0.0,2
+bmi,float64,0,0.0,163
+bp,float64,0,0.0,100
+s1,float64,0,0.0,141
+s2,float64,0,0.0,302
+s3,float64,0,0.0,63
+s4,float64,0,0.0,66
+s5,float64,0,0.0,184
+s6,float64,0,0.0,56
+target,float64,0,0.0,214

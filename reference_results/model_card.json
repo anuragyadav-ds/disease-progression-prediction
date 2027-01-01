@@ -1,0 +1,28 @@
+{
+  "project": "01_disease_progression",
+  "intended_use": "Educational regression, model comparison and interpretation.",
+  "data_source": "scikit-learn load_diabetes: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html",
+  "metrics": {
+    "selected_model": "ridge",
+    "train_n": 353,
+    "test_n": 89,
+    "test": {
+      "mae": 42.81199941834889,
+      "rmse": 53.7774540653439,
+      "r2": 0.454146520706982
+    },
+    "baseline_test": {
+      "mae": 62.741573033707866,
+      "rmse": 72.88624351948742,
+      "r2": -0.0026901354551447376
+    },
+    "test_mae_bootstrap_95_ci": [
+      36.08726184524661,
+      49.78790130272463
+    ]
+  },
+  "limitations": "Small historical dataset and random holdout; no external or longitudinal cohort validation. Predictor associations are not causal; subgroup counts are limited. Do not use for clinical decisions.",
+  "random_seed": 42,
+  "python": "3.12.16",
+  "scikit_learn": "1.8.0"
+}
